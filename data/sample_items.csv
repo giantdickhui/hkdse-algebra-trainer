@@ -1,0 +1,2 @@
+topic_code,difficulty,stem_en,stem_zh,options_en,options_zh,answer_index,explanation_en,explanation_zh
+subject-change,1,"Make x the subject: y = 3x+5","把 x 作為主項：y=3x+5","['x=(y−5)/3','x=3y+5','x=(y+5)/3','x=3(y−5)']","['x=(y−5)/3','x=3y+5','x=(y+5)/3','x=3(y−5)']",0,"Subtract 5, then divide by 3","先減5再除3"
